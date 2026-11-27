@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>College Banner</title>
+</head>
+<body>
+<hr>
+<hr color="purple">
+<img src="C:\3BSCCSB01\psgrkcw-new-logo.png">
+<hr color="purple">
+<hr>
+<center><h1>PSGR Krishnammal College For Women</h1><center><br>
+<text align=left>
+<h2>Why you should choose PSGRKCW?</h2>
+<big>
+<pre>
+<b>1.No.1 college in Tamil Nadu</b>
+<i>2.No.9 college in India</i>
+<u>3.Trending Syllabus</u>
+<mark>4.Friendly Faculties</mark>
+<b><i>5.No Ragging</b></i>
+6.Our college provides <strong>FREE</strong> H<SUB>2</SUB>O.
+<em>7.Excellent Placements</em>
+8.Strict Prohibition of <del>Drugs</del>
+</pre>
+</big>
+</text align=left>
+<text align=center><MARQUEE><big><b>Admissions open from 23<sup>rd</sup>November 2026.</b></big></MARQUEE></text align=center>
+</body>
+</html>
